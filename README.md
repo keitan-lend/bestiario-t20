@@ -1,8 +1,6 @@
 # Bestiário de Arton (bestiario-t20)
 
-Módulo para Foundry VTT (v13/v14) com o sistema Tormenta20. Uso pessoal da própria mesa; requer o livro Bestiário de Arton (Jambô Editora).
-Mantenha este repositório **privado**: ele contém regras e imagens do livro.
-
+Módulo para Foundry VTT (v13/v14) com o sistema Tormenta20. 
 ## Conteúdo
 - **Criaturas**: 181 fichas do livro + Ankhenaten (Chefe Final), em pastas por ND.
 - **Opções de Personagem**: raças, habilidades, bênçãos vampíricas, poderes e chassis de golem.
@@ -10,8 +8,19 @@ Mantenha este repositório **privado**: ele contém regras e imagens do livro.
 
 Errata do encarte aplicada.
 
-## Instalação
-Copie a pasta `bestiario-t20` para `Data/modules/` (ou importe o zip pelo The Forge), reinicie o Foundry e ative o módulo no mundo.
+## Instalação por manifesto
+
+No Foundry: **Módulos → Instalar Módulo → URL do manifesto**, cole o link abaixo e clique em Instalar.
+
+```
+https://github.com/keitan-lend/bestiario-t20/releases/latest/download/module.json
+```
+
+## Aviso
+
+Material de fã, **não oficial** e **sem fins lucrativos**. Não substitui o livro: é preciso ter o *Bestiário de Arton* (Jambô Editora) para usá-lo.
+Tormenta20, o Bestiário de Arton e suas ilustrações pertencem à Jambô Editora e aos autores.
+A pedido da Jambô, este repositório e suas versões serão retirados do ar imediatamente.
 
 ## Pendências
 - Conferir no Foundry os totais de ataque, defesa e perícias.
