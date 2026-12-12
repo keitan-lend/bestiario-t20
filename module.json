@@ -1,0 +1,77 @@
+{
+  "id": "bestiario-t20",
+  "title": "Bestiário de Arton (T20)",
+  "description": "Criaturas, opções de personagem, itens e magias do Bestiário de Arton e do encarte Baú Secreto dos Monstros, para Tormenta20. Uso pessoal.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "keitan-lend"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "verified": "1.6.2"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "criaturas",
+      "label": "Criaturas",
+      "type": "Actor",
+      "path": "./packs/criaturas",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "GAMEMASTER": "OWNER"
+      },
+      "locked": true
+    },
+    {
+      "name": "opcoes-de-personagem",
+      "label": "Opções de Personagem",
+      "type": "Item",
+      "path": "./packs/opcoes-de-personagem",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      },
+      "locked": true
+    },
+    {
+      "name": "itens-e-magias",
+      "label": "Itens e Magias",
+      "type": "Item",
+      "path": "./packs/itens-e-magias",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      },
+      "locked": true
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Bestiário de Arton",
+      "sorting": "m",
+      "color": "#6b0606",
+      "packs": [
+        "criaturas",
+        "opcoes-de-personagem",
+        "itens-e-magias"
+      ]
+    }
+  ],
+  "url": "https://github.com/keitan-lend/bestiario-t20"
+}
