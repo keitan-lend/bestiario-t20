@@ -1,0 +1,29 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Atualizar versão e link de download no module.json
+        run: |
+          jq --arg v "${GITHUB_REF_NAME#v}" \
+             --arg d "https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/bestiario-t20.zip" \
+             '.version = $v | .download = $d' module.json > module.tmp
+          mv module.tmp module.json
+
+      - name: Gerar o zip do módulo
+        run: zip -r bestiario-t20.zip module.json README.md packs tokens
+
+      - name: Publicar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" bestiario-t20.zip module.json --title "$GITHUB_REF_NAME" --generate-notes
