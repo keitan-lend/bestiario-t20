@@ -2,9 +2,9 @@
 
 Módulo para Foundry VTT (v13/v14) com o sistema Tormenta20. 
 ## Conteúdo
-- **Criaturas**: 181 fichas do livro + Ankhenaten (Chefe Final), em pastas por ND.
-- **Opções de Personagem**: raças, habilidades, bênçãos vampíricas, poderes e chassis de golem.
-- **Itens e Magias**: Gládio, venenos, Bomba Óssea, Osso Entalhado, Megalon e Conjurar Noggs.
+- **Criaturas**: 181 fichas + Ankhenaten (Chefe Final), em pastas por ND.
+- **Opções de Personagem**: raças, habilidades, poderes, chassis de golem, 26 parceiros, benefícios e magias de lâmia.
+- **Itens e Magias**: tesouros e materiais especiais, armas, venenos, Megalon e Conjurar Noggs.
 
 Errata do encarte aplicada.
 
@@ -25,7 +25,7 @@ A pedido da Jambô, este repositório e suas versões serão retirados do ar ime
 ## Pendências
 - Conferir no Foundry os totais de ataque, defesa e perícias.
 - Criaturas sem token (usam ícone padrão): veja a lista abaixo.
-- Não incluídos: regras de mestre (chefes finais, fontes de poder, emanações, vilão modular), texto narrativo e itens narrativos das caixas laterais.
+- Não incluídas: regras de mestre (chefes finais, fontes de poder, emanações, vilão modular) e texto narrativo.
 - Raças sem automação de armas naturais/efeitos ativos.
 
 ## Sem token
