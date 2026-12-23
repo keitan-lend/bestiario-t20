@@ -1,5 +1,12 @@
 # Bestiário de Arton (bestiario-t20)
 
+> [!IMPORTANT]
+> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
+> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
+> Este módulo não substitui o livro.
+>
+> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+
 Módulo para Foundry VTT (v13/v14) com o sistema Tormenta20. 
 ## Conteúdo
 - **Criaturas**: 181 fichas + Ankhenaten (Chefe Final), em pastas por ND.
