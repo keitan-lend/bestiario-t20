@@ -29,6 +29,9 @@ Material de fã, **não oficial** e **sem fins lucrativos**. Não substitui o li
 Tormenta20, o Bestiário de Arton e suas ilustrações pertencem à Jambô Editora e aos autores.
 A pedido da Jambô, este repositório e suas versões serão retirados do ar imediatamente.
 
+## Compatibilidade
+Funciona sozinho. As fichas já trazem os dados que o módulo *Tormenta20 — Correções de Regras* (tormenta20-correcoes) lê: CD e resistência de cada habilidade, Int nula, imunidades a condição, incorpóreo, imunidade a crítico, Fraqueza Zumbi e dano à metade do Ogro. A Furtividade já soma o tamanho.
+
 ## Pendências
 - Conferir no Foundry os totais de ataque, defesa e perícias.
 - Criaturas sem token (usam ícone padrão): veja a lista abaixo.
