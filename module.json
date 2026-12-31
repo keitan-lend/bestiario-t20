@@ -2,7 +2,7 @@
   "id": "bestiario-t20",
   "title": "Bestiário de Arton (T20)",
   "description": "Criaturas, opções de personagem, itens e magias do Bestiário de Arton para Tormenta20. Material de fã, não oficial e sem fins lucrativos. Requer o livro.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "authors": [
     {
       "name": "keitan-lend"
@@ -18,7 +18,7 @@
         "id": "tormenta20",
         "type": "system",
         "compatibility": {
-          "verified": "1.6.2"
+          "verified": "1.6.7"
         }
       }
     ]

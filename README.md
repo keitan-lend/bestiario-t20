@@ -1,44 +1,82 @@
-# Bestiário de Arton (bestiario-t20)
+# Bestiário de Arton — Tormenta20
 
-> [!IMPORTANT]
-> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
-> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
-> Este módulo não substitui o livro.
->
-> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+**As criaturas, os perigos e as possibilidades do Bestiário de Arton dentro do Foundry VTT.**
 
-Módulo para Foundry VTT (v13/v14) com o sistema Tormenta20. 
-## Conteúdo
-- **Criaturas**: 181 fichas + Ankhenaten (Chefe Final), em pastas por ND.
-- **Opções de Personagem**: raças, habilidades, poderes, chassis de golem, 26 parceiros, benefícios e magias de lâmia.
-- **Itens e Magias**: tesouros e materiais especiais, armas, venenos, Megalon e Conjurar Noggs.
+O **Bestiário de Arton** reúne fichas de criaturas e diversos conteúdos do livro em compêndios organizados para o sistema Tormenta20. Consulte as criaturas, prepare encontros e encontre opções de personagem, itens e magias sem precisar cadastrar tudo manualmente no Foundry.
 
-Errata do encarte aplicada.
+## 📚 Conteúdo
 
-## Instalação por manifesto
+O módulo disponibiliza três compêndios, reunidos na pasta **Bestiário de Arton**:
 
-No Foundry: **Módulos → Instalar Módulo → URL do manifesto**, cole o link abaixo e clique em Instalar.
+### 🐉 Criaturas
 
-```
-https://github.com/keitan-lend/bestiario-t20/releases/latest/download/module.json
-```
+- **181 fichas de criaturas**, organizadas em pastas por Nível de Desafio (ND).
+- Ankhenaten, o Chefe Final.
+- Fichas preparadas para utilização no sistema Tormenta20.
+- Errata do encarte aplicada.
 
-## Aviso
+### 🧬 Opções de Personagem
 
-Material de fã, **não oficial** e **sem fins lucrativos**. Não substitui o livro: é preciso ter o *Bestiário de Arton* (Jambô Editora) para usá-lo.
-Tormenta20, o Bestiário de Arton e suas ilustrações pertencem à Jambô Editora e aos autores.
-A pedido da Jambô, este repositório e suas versões serão retirados do ar imediatamente.
+Conteúdos para ampliar as possibilidades de criação e evolução dos personagens:
 
-## Compatibilidade
-Funciona sozinho. As fichas já trazem os dados que o módulo *Tormenta20 — Correções de Regras* (tormenta20-correcoes) lê: CD e resistência de cada habilidade, Int nula, imunidades a condição, incorpóreo, imunidade a crítico, Fraqueza Zumbi e dano à metade do Ogro. A Furtividade já soma o tamanho.
+- Raças e habilidades.
+- Poderes.
+- Chassis de golem.
+- 26 parceiros.
+- Benefícios.
+- Magias de lâmia.
 
-## Pendências
-- Conferir no Foundry os totais de ataque, defesa e perícias.
-- Criaturas sem token (usam ícone padrão): veja a lista abaixo.
-- Não incluídas: regras de mestre (chefes finais, fontes de poder, emanações, vilão modular) e texto narrativo.
-- Raças sem automação de armas naturais/efeitos ativos.
+### ⚔️ Itens e Magias
 
-## Sem token
+- Tesouros e materiais especiais.
+- Armas.
+- Venenos.
+- Megalon.
+- Conjurar Noggs.
+
+## ⚙️ Compatibilidade
+
+- **Foundry VTT:** versão 13 ou superior (verificado na versão 14).
+- **Sistema:** Tormenta20 1.6.7.
+- **Dependências:** nenhuma obrigatória.
+
+O módulo funciona de forma independente. Entretanto, suas fichas também foram preparadas para aproveitar funcionalidades do módulo **Tormenta20 — Correções de Regras**.
+
+Entre os dados contemplados estão CDs e resistências de habilidades, Inteligência nula, imunidades a condições, incorporeidade, imunidade a crítico, Fraqueza Zumbi e dano reduzido à metade do Ogro. A perícia Furtividade também já considera o tamanho da criatura.
+
+## 📥 Instalação
+
+### Pelo manifesto
+
+1. Abra o Foundry VTT.
+2. Acesse **Módulos → Instalar Módulo**.
+3. No campo de URL do manifesto, cole:
+
+   `https://github.com/keitan-lend/bestiario-t20/releases/latest/download/module.json`
+
+4. Clique em **Instalar**.
+5. Entre em um mundo com o sistema Tormenta20 e habilite o módulo em **Gerenciar Módulos**.
+
+### Utilização
+
+Depois de habilitado, os compêndios estarão disponíveis na seção **Compêndios** do Foundry, dentro da pasta **Bestiário de Arton**.
+
+O Mestre poderá consultar as fichas e importar os conteúdos desejados para o mundo, conforme a necessidade da campanha.
+
+## ⚠️ Limitações e conteúdos não incluídos
+
+O projeto ainda possui algumas limitações:
+
+- Os totais de ataques, Defesa e perícias precisam de conferência dentro do Foundry.
+- Algumas criaturas ainda não possuem token próprio e utilizam o ícone padrão.
+- Regras de Mestre, como chefes finais, fontes de poder, emanações e vilão modular, não estão incluídas.
+- Textos narrativos das criaturas não estão incluídos.
+- Algumas raças ainda não possuem automação de armas naturais e efeitos ativos.
+
+### Criaturas sem token próprio
+
+As seguintes criaturas utilizam o ícone padrão:
+
 - Alce
 - Ameba Gigante
 - Bovino Ensandecido
@@ -78,3 +116,18 @@ Funciona sozinho. As fichas já trazem os dados que o módulo *Tormenta20 — Co
 - Vampiro Neófito
 - Veleiro de Piratas Condenados
 - Vórtice de Mana
+
+## 📜 Aviso importante
+
+Este é um projeto de fã, independente, sem fins lucrativos e sem vínculo com a Jambô Editora.
+
+**É necessário possuir o Bestiário de Arton original para utilizar este módulo.** O conteúdo disponibilizado não substitui o livro.
+
+Tormenta20, o Bestiário de Arton e suas ilustrações são propriedades da Jambô Editora e de seus respectivos autores. Caso solicitado pela editora, o repositório e suas versões serão retirados do ar imediatamente.
+
+## ❤️ Créditos
+
+Desenvolvido por **keitan-lend**, como um projeto de fã para facilitar a utilização do conteúdo de Tormenta20 no Foundry VTT.
+
+- [Repositório no GitHub](https://github.com/keitan-lend/bestiario-t20)
+- [Jambô Editora](https://jamboeditora.com.br/)
